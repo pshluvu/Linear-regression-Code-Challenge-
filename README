@@ -1,0 +1,24 @@
+# 🌱 Linear Regression [Code Challenge]
+
+## 📖 Overview
+This project explores the use of **linear regression** to analyze the relationship between farm features and the **standard yield** of crops. By examining correlations and fitting regression models, we aim to predict future yields and evaluate the accuracy of these predictions.
+
+## 🎯 Objectives
+- Investigate relationships between farm features and yield.
+- Use **scatter plots** and **correlation coefficients** to identify linear trends.
+- Fit **linear regression models** to predict crop yield.
+- Evaluate models using:
+  - **R-squared (R²)**
+  - **Mean Absolute Error (MAE)**
+  - **Mean Squared Error (MSE)**
+  - **Root Mean Squared Error (RMSE)**
+- Perform **residual analysis** to validate assumptions and improve predictive accuracy.
+
+## 🛠️ Tools & Libraries
+- **Python 3**
+- **NumPy** – numerical computations
+- **Pandas** – data manipulation
+- **Matplotlib / Seaborn** – visualization
+- **Scikit-learn** – regression modeling & evaluation metrics
+
+## 📂 Project Structure
